@@ -22,7 +22,7 @@ describe('CRUD_API', () => {
 
         it('GET a single product', () => {
             cy.request("GET", "localhost:5555/products/5").then((res) => {
-                expect(res.status).to.eq(200);                
+                expect(res.status).to.eq(200);
                 cy.log(res.body);
                 cy.log(res.body.id);
                 cy.log(res.body.name);
@@ -33,7 +33,7 @@ describe('CRUD_API', () => {
         });
 
         it('CREATE a product', () => {
-            cy.request("POST", "localhost:5555/products", {name: 'cyPreke', price: 0.99, description: 'pigi test preke'}).then((res) => {
+            cy.request("POST", "localhost:5555/products", { name: 'cyPreke', price: 0.99, description: 'pigi test preke' }).then((res) => {
 
                 expect(res.status).to.eq(201);
                 cy.log(res.body);
@@ -41,7 +41,7 @@ describe('CRUD_API', () => {
         });
 
         it('UPDATE a product', () => {
-            cy.request("PUT", "localhost:5555/products/16", {name: 'test', price: 1.99, description: 'pigi test preke'}).then((res) => {
+            cy.request("PUT", "localhost:5555/products/16", { name: 'test', price: 1.99, description: 'pigi test preke' }).then((res) => {
                 expect(res.status).to.eq(200);
                 expect(res.body).to.have.property('id', 16);
                 cy.log(res.body);

@@ -179,7 +179,7 @@ app.delete('/products/:id', async (req, res) => {
             res.status(500).json({ error: err.message });
             return;
         }
-        res.status(200).json({message: 'Produktas ištrintas sėkmingai!'});
+        res.status(200).json({ message: 'Produktas ištrintas sėkmingai!' });
     });
 });
 
