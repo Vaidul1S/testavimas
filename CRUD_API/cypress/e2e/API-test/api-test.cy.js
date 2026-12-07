@@ -55,6 +55,5 @@ describe('CRUD_API', () => {
                 cy.log(res.body);
             });
         });
-
-    })
+    });
 });
