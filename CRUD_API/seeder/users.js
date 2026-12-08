@@ -6,4 +6,5 @@ export const users = [
     {id: 5, username: 'Zuikis'},
     {id: 6, username: 'Žirafa'},
     {id: 7, username: 'Vilkas'},
+    {id: 8, username: 'Kupranugaris'},
 ]
