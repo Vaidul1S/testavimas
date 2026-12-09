@@ -15,7 +15,6 @@ describe('Tic Tac Toe', () => {
     cy.get('[data-testid="square-0"]').click();
     cy.get('[data-testid="square-0"]').should('have.text', 'X');
     cy.get('[data-testid="status"]').should('have.text', 'Next player: O');
-
     cy.get('[data-testid="square-7"]').click();
     cy.get('[data-testid="square-7"]').should('have.text', 'O');
     cy.get('[data-testid="status"]').should('have.text', 'Next player: X');
@@ -28,7 +27,6 @@ describe('Tic Tac Toe', () => {
     cy.get('[data-testid="square-3"]').click(); //X
     cy.get('[data-testid="square-4"]').click();
     cy.get('[data-testid="square-6"]').click(); //X
-
     cy.get('[data-testid="status"]').should('contain', 'Winner: X');
 
   });
