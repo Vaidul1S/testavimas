@@ -28,9 +28,9 @@ describe('Tic Tac Toe', () => {
     cy.get('[data-testid="square-3"]').click(); //X
     cy.get('[data-testid="square-4"]').click();
     cy.get('[data-testid="square-6"]').click(); //X
- 
+
     cy.get('[data-testid="status"]').should('contain', 'Winner: X');
-   
+
   });
 
   it('Reset button', () => {
