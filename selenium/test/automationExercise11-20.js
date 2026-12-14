@@ -441,7 +441,7 @@ import { expect } from 'chai';
                 await driver.wait(until.urlIs('https://automationexercise.com/'), 5000);
                 await driver.wait(until.elementLocated(By.xpath('/html/body/div/div[2]/div[2]/div[2]/div[2]/button[1]')), 5000).click(); //accept cookies
 
-                await driver.wait(until.elementLocated(By.xpath('//*[@id="accordian"]/div[1]/div[1]/h4/a/span')), 5000).click();                
+                await driver.wait(until.elementLocated(By.xpath('//*[@id="accordian"]/div[1]/div[1]/h4/a/span')), 5000).click();
                 await driver.sleep(800);
 
                 await driver.wait(until.elementLocated(By.xpath('//*[@id="Women"]/div/ul/li[1]/a')), 5000).click();
@@ -449,14 +449,14 @@ import { expect } from 'chai';
 
                 expect(await driver.wait(until.elementLocated(By.xpath('/html/body/section/div/div[2]/div[2]/div/h2')), 5000).getText()).to.contain('WOMEN -  DRESS PRODUCTS');
 
-                await driver.wait(until.elementLocated(By.xpath('//*[@id="accordian"]/div[2]/div[1]/h4/a')), 5000).click();                
+                await driver.wait(until.elementLocated(By.xpath('//*[@id="accordian"]/div[2]/div[1]/h4/a')), 5000).click();
                 await driver.sleep(800);
 
                 await driver.wait(until.elementLocated(By.xpath('//*[@id="Men"]/div/ul/li[1]/a')), 5000).click();
                 await driver.sleep(800);
 
                 expect(await driver.wait(until.elementLocated(By.xpath('/html/body/section/div/div[2]/div[2]/div/h2')), 5000).getText()).to.contain('MEN - TSHIRTS PRODUCTS');
-                
+
             } catch (error) {
                 console.error("❌ Test failed:", error);
             } finally {
@@ -478,8 +478,8 @@ import { expect } from 'chai';
                 expect(await driver.wait(until.urlIs('https://automationexercise.com/brand_products/Biba'), 5000)).to.equal(true);
 
                 await driver.wait(until.elementLocated(By.xpath('/html/body/section/div/div[2]/div[1]/div/div[2]/div/ul/li[1]/a')), 5000).click();
-                expect(await driver.wait(until.urlIs('https://automationexercise.com/brand_products/Polo'), 5000)).to.equal(true);            
-                
+                expect(await driver.wait(until.urlIs('https://automationexercise.com/brand_products/Polo'), 5000)).to.equal(true);
+
             } catch (error) {
                 console.error("❌ Test failed:", error);
             } finally {
@@ -541,7 +541,7 @@ import { expect } from 'chai';
                 const products = await driver.findElements(By.css('productinfo'));
 
                 for (let i = 0; i < products.length; i++) {
-                    expect(products[i]).to.contain('Jeans');                    
+                    expect(products[i]).to.contain('Jeans');
                 };
 
                 const addToCartBtn = await driver.wait(until.elementLocated(By.css('[data-product-id="33"]')), 5000);
@@ -553,7 +553,7 @@ import { expect } from 'chai';
                 await driver.wait(until.elementLocated(By.xpath('//*[@id="cartModal"]/div/div/div[2]/p[2]/a')), 5000).click();
 
                 await driver.wait(until.urlIs('https://automationexercise.com/view_cart'), 5000);
-            
+
                 expect(await driver.findElement(By.css('#product-33 .cart_description')).getText()).to.contain('Soft Stretch Jeans');
                 expect(await driver.findElement(By.css('#product-33 .cart_price')).getText()).to.contain('Rs. 799');
                 expect(await driver.findElement(By.css('#product-33 .cart_quantity')).getText()).to.contain('1');
@@ -563,13 +563,13 @@ import { expect } from 'chai';
                 const confirmTest = await driver.wait(until.elementLocated(By.xpath("//*[contains(text(),'Account Deleted!')]")), 5000).getText();
 
                 expect(confirmTest).to.equal('ACCOUNT DELETED!');
-                
+
             } catch (error) {
                 console.error("❌ Test failed:", error);
             } finally {
                 await driver.quit();
             }
         });
-        
+
     });
 })();
