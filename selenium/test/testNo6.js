@@ -14,7 +14,6 @@ describe('Todo testing', function () {
 
     it('Delete all completed tasks at once', async function () {
         await driver.get('https://todolist.james.am/#/');
-
         await driver.wait(until.elementLocated(By.className('new-todo')), 3000);
 
         const newTodoInput = await driver.findElement(By.className('new-todo'));
@@ -27,19 +26,15 @@ describe('Todo testing', function () {
 
         const todoCheckboxes = await driver.findElements(By.css('.todo-list .toggle'));
         if (todoCheckboxes.length > 0) {
-            await todoCheckboxes[3].click(); 
-            await todoCheckboxes[4].click(); 
-            await todoCheckboxes[5].click(); 
-        }
+            await todoCheckboxes[3].click();
+            await todoCheckboxes[4].click();
+            await todoCheckboxes[5].click();
+        };
 
         const clearBtn = await driver.findElement(By.xpath("//footer/button[contains(., 'Clear')]"));
-
         await clearBtn.click();
-        
         const completedBtn = await driver.findElement(By.xpath("//ul/li[3]/a[contains(., 'Completed')]"));
-
         await completedBtn.click();
-
         const completedList = await driver.findElements(By.css('.todo-list li'));
 
         expect(completedList.length).to.equal(0);
