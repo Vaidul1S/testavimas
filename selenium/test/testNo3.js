@@ -30,7 +30,7 @@ import { Builder, By, Key, until } from 'selenium-webdriver';
                     console.log('Item successfully deleted.');
                 } else {
                     console.log('Failed to delete the item.');
-                }
+                };
 
             } finally {
                 await driver.quit();
