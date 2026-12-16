@@ -30,7 +30,7 @@ describe('Editing todo', function () {
 
         for (let i = 0; i < 50; i++) {
             await editField.sendKeys(Key.BACK_SPACE);
-        }
+        };
 
         await editField.sendKeys('Edited todo', Key.RETURN);
 
