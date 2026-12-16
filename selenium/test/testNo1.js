@@ -25,7 +25,7 @@ import { expect } from 'chai';
             } finally {
                 // Quit the browser even if the test fails
                 await driver.quit();
-            }
+            };
         });
     });
 })();
