@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import './App.css';
 
-// front npm run dev
+// front - npm run dev - http://localhost:5173/
 
 function App() {
   const [squares, setSquares] = useState(Array(9).fill(null));
