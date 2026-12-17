@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import './App.css';
 
+// front npm run dev
+
 function App() {
   const [squares, setSquares] = useState(Array(9).fill(null));
   const [xIsNext, setXIsNext] = useState(true);
