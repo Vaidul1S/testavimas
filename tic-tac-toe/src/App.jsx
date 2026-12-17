@@ -46,7 +46,7 @@ function App() {
     ? <h2>Winner: {winner}</h2>
     : isDraw
       ? <h2>Game is a draw!</h2>
-      : `Turn of player: ${xIsNext ? 'X' : 'O'}`
+      : `Turn of the player: ${xIsNext ? 'X' : 'O'}`
 
   return (
     <section>
