@@ -25,21 +25,21 @@ function App() {
         return squares[a]
       }
     }
-    return null
+    return null;
   }
 
   const handleClick = (i) => {
-    if (squares[i] || calculateWinner(squares)) return
+    if (squares[i] || calculateWinner(squares)) return;
 
-    const nextSquares = squares.slice()
-    nextSquares[i] = xIsNext ? 'X' : 'O'
-    setSquares(nextSquares)
-    setXIsNext(!xIsNext)
+    const nextSquares = squares.slice();
+    nextSquares[i] = xIsNext ? 'X' : 'O';
+    setSquares(nextSquares);
+    setXIsNext(!xIsNext);
   }
 
   const resetGame = () => {
-    setSquares(Array(9).fill(null))
-    setXIsNext(true)
+    setSquares(Array(9).fill(null));
+    setXIsNext(true);
   }
 
   const winner = calculateWinner(squares)
