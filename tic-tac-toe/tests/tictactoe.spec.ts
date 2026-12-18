@@ -11,7 +11,7 @@ test.describe('Tic Tac Toe', () => {
     await expect(squares).toHaveCount(9);
     for (let i = 0; i < 9; i++) {
       await expect(squares.nth(i)).toBeEmpty();
-    }
+    };
   });
 
   test('Players order should alternate', async ({ page }) => {
@@ -44,6 +44,6 @@ test.describe('Tic Tac Toe', () => {
     await expect(squares).toHaveCount(9);
     for (let i = 0; i < 9; i++) {
       await expect(squares.nth(i)).toBeEmpty();
-    }
+    };
   });
 });
